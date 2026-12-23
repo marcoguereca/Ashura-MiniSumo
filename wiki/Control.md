@@ -2,6 +2,12 @@
 
 El [programa de la revisión 2.1](../firmware/Mark2.1_UltimateAshura/Mark2.1_UltimateAshura.ino) recibe un mando mediante Bluepad32. La clase [TB6612FNG](../firmware/Mark2.1_UltimateAshura/componentes.h) configura los canales PWM y traduce velocidades en salidas de motor.
 
+![Del mando a los motores](images/arquitectura.svg)
+
+*Al desconectarse el mando se borra su referencia. La rama de pérdida de enlace carece de una orden explícita de parada.*
+
+[Ver la condición de enlace en el código](../firmware/Mark2.1_UltimateAshura/Mark2.1_UltimateAshura.ino#L59)
+
 | Entrada | Función programada |
 | --- | --- |
 | Gatillo derecho o izquierdo | Avance o retroceso |
